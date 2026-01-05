@@ -1,2 +1,10 @@
 # banking_data_analysis
-the analysis of bank as per their loan and deposits of the customers in the banks.
+As per the data analyst's assessment, the banking portfolio reveals a high-value client base with distinct financial behaviors tied to risk and loyalty tiers. Below are the key analytical insights derived from the dataset:
+
+1. Risk-Weighted Performance: There is a direct and aggressive scaling between risk weighting and credit utilization. Clients in the highest risk category (Risk Weighting 5) command an average estimated income of approximately $310,000, which is nearly four times that of Tier 1 clients. Consequently, this group carries the highest debt burden, with average bank loans nearing $975,000 and credit card balances averaging over $5,200, suggesting that the bank’s highest-revenue clients also represent the highest concentration of credit risk.
+
+2. Loyalty and Deposit Liquidity: The "Jade" loyalty segment is the most valuable in terms of liquidity, maintaining the highest average bank deposits at approximately $696,576. Interestingly, while "Silver" clients earn slightly more on average ($175,105), they maintain lower deposit balances than the "Jade" group. This indicates that the "Jade" classification effectively captures "sticky" capital—clients who maintain high cash reserves within the institution regardless of income fluctuations.
+
+3. Portfolio Correlations: Statistical analysis shows a strong correlation (0.75) between total bank deposits and savings account balances, confirming that savings are the primary driver of the bank’s deposit base. Furthermore, business lending exhibits a moderate positive correlation with both bank loans (0.41) and deposits (0.44), identifying a core segment of "power users" who utilize the bank for both private wealth management and commercial financing.
+
+4. Property and Asset Stability: Despite the high income levels, property ownership shows a neutral correlation with other financial metrics. This suggests that the current client base may prioritize liquid assets and business investments over real estate, or that property acquisition is independent of the bank's internal lending and income assessment cycles.
